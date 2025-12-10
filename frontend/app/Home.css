@@ -1,0 +1,140 @@
+/* --- MAIN CONTAINER --- */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  /* CHANGED: Softer, warmer off-white background */
+  background: #f5f3f0; 
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h1 {
+  text-align: center;
+  /* CHANGED: A softer, deep charcoal for less harsh contrast */
+  color: #4b4b4b; 
+  margin-bottom: 20px;
+}
+
+/* --- FORM --- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: 600;
+  color: #444;
+  margin-right: 8px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="file"],
+select {
+  padding: 8px 10px;
+  /* CHANGED: A warmer, softer border color */
+  border: 1px solid #d6d2c4;
+  border-radius: 8px;
+  outline: none;
+  width: 100%;
+  max-width: 350px;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  /* CHANGED: Focus state now uses the primary Muted Teal */
+  border-color: #00b894;
+}
+
+/* --- RADIO & CHECKBOX --- */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 5px;
+}
+
+span {
+  margin-right: 15px;
+}
+
+/* --- BUTTONS --- */
+button,
+input[type="button"] {
+  /* CHANGED: Primary buttons now use the Muted Teal */
+  background: #00b894;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+button:hover,
+input[type="button"]:hover {
+  /* CHANGED: Hover state is a darker version of the Teal */
+  background: #00a085;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* --- LIST --- */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul h1 {
+  margin-bottom: 15px;
+}
+
+li {
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+li img {
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* --- IMAGE PREVIEW --- */
+img {
+  margin-top: 10px;
+}
+
+/* --- Show/Hide Button --- */
+main > button {
+  display: block;
+  margin: 20px auto 0;
+  /* CHANGED: This secondary action button uses the Soft Peach accent */
+  background: #fab1a0;
+}
+
+main > button:hover {
+  /* CHANGED: Hover state is a darker version of the Peach */
+  background: #e39b89;
+}
+
+/* --- Small responsive tweaks --- */
+@media (max-width: 600px) {
+  main {
+    padding: 20px;
+  }
+  input, select {
+    width: 100%;
+  }
+}
